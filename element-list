@@ -1,5 +1,6 @@
 $dokka.format:javadoc-v1
 $dokka.linkExtension:html
+$dokka.location:com.alibaba.fastjson2/OffsetJSONReader.OffsetResult///PointingToDeclaration/com/alibaba/fastjson2/OffsetJSONReader.OffsetResult.html
 $dokka.location:pers.neige.neigeitems.action.impl/TreeAction.TreeActionType///PointingToDeclaration/pers/neige/neigeitems/action/impl/TreeAction.TreeActionType.html
 $dokka.location:pers.neige.neigeitems.action/ActionContext.Builder///PointingToDeclaration/pers/neige/neigeitems/action/ActionContext.Builder.html
 $dokka.location:pers.neige.neigeitems.annotation/Awake.LifeCycle///PointingToDeclaration/pers/neige/neigeitems/annotation/Awake.LifeCycle.html
@@ -24,6 +25,7 @@ $dokka.location:pers.neige.neigeitems.libs.bot.inker.bukkit.nbt/Nbt.Unsafe///Poi
 $dokka.location:pers.neige.neigeitems.libs.bot.inker.bukkit.nbt/NbtCompound.Unsafe///PointingToDeclaration/pers/neige/neigeitems/libs/bot/inker/bukkit/nbt/NbtCompound.Unsafe.html
 $dokka.location:pers.neige.neigeitems.manager/AbstractConfigManager.FileConfig///PointingToDeclaration/pers/neige/neigeitems/manager/AbstractConfigManager.FileConfig.html
 $dokka.location:pers.neige.neigeitems.manager/AbstractConfigManager.RawConfig///PointingToDeclaration/pers/neige/neigeitems/manager/AbstractConfigManager.RawConfig.html
+$dokka.location:pers.neige.neigeitems.manager/AbstractFileManager.FileConfig///PointingToDeclaration/pers/neige/neigeitems/manager/AbstractFileManager.FileConfig.html
 $dokka.location:pers.neige.neigeitems.manager/ItemManager.SaveResult///PointingToDeclaration/pers/neige/neigeitems/manager/ItemManager.SaveResult.html
 $dokka.location:pers.neige.neigeitems.ref.network/RefPacketPlayInFlying.Pos///PointingToDeclaration/pers/neige/neigeitems/ref/network/RefPacketPlayInFlying.Pos.html
 $dokka.location:pers.neige.neigeitems.ref.network/RefPacketPlayInFlying.PosRot///PointingToDeclaration/pers/neige/neigeitems/ref/network/RefPacketPlayInFlying.PosRot.html
@@ -37,19 +39,20 @@ $dokka.location:pers.neige.neigeitems.utils.cooldown/StackableCooldown.Config///
 $dokka.location:pers.neige.neigeitems.utils.cooldown/StackableCooldown.ConsumeResult///PointingToDeclaration/pers/neige/neigeitems/utils/cooldown/StackableCooldown.ConsumeResult.html
 $dokka.location:pers.neige.neigeitems.utils.cooldown/StackableCooldown.Status///PointingToDeclaration/pers/neige/neigeitems/utils/cooldown/StackableCooldown.Status.html
 $dokka.location:pers.neige.neigeitems.utils/SamplingUtils.SamplingResult///PointingToDeclaration/pers/neige/neigeitems/utils/SamplingUtils.SamplingResult.html
+$dokka.location:pers.neige.neigeitems.utils/SchedulerUtils.TaskHandle///PointingToDeclaration/pers/neige/neigeitems/utils/SchedulerUtils.TaskHandle.html
+com.alibaba.fastjson2
 pers.neige.neigeitems
 pers.neige.neigeitems.action
 pers.neige.neigeitems.action.catcher
 pers.neige.neigeitems.action.container
 pers.neige.neigeitems.action.evaluator
 pers.neige.neigeitems.action.evaluator.impl
-pers.neige.neigeitems.action.evaluator.impl.bool
-pers.neige.neigeitems.action.evaluator.impl.dbl
-pers.neige.neigeitems.action.evaluator.impl.i32
-pers.neige.neigeitems.action.evaluator.impl.i64
-pers.neige.neigeitems.action.evaluator.impl.string
+pers.neige.neigeitems.action.evaluator.impl.converter
+pers.neige.neigeitems.action.evaluator.impl.list
 pers.neige.neigeitems.action.handler
 pers.neige.neigeitems.action.impl
+pers.neige.neigeitems.action.node
+pers.neige.neigeitems.action.node.impl
 pers.neige.neigeitems.action.result
 pers.neige.neigeitems.annotation
 pers.neige.neigeitems.calculate
@@ -133,9 +136,13 @@ pers.neige.neigeitems.ref.tags
 pers.neige.neigeitems.ref.util
 pers.neige.neigeitems.ref.world
 pers.neige.neigeitems.ref.world.inventory
+pers.neige.neigeitems.ref.world.item
 pers.neige.neigeitems.ref.world.item.component
+pers.neige.neigeitems.ref.world.item.enchantment
+pers.neige.neigeitems.ref.world.item.equipment.trim
 pers.neige.neigeitems.ref.world.level
 pers.neige.neigeitems.ref.world.level.chunk.storage
+pers.neige.neigeitems.ref.world.level.storage
 pers.neige.neigeitems.scanner
 pers.neige.neigeitems.script
 pers.neige.neigeitems.script.tool
